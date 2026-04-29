@@ -1,0 +1,12 @@
+{
+  "name": "steamlab-web",
+  "version": "1.0.0",
+  "description": "Página web sobre educación STEAM — Proyecto final de curso - Desarrollo Web, Isaac Tordecilla",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
